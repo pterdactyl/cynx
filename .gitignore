@@ -1,0 +1,18 @@
+# Binaries
+cynx
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.out
+*.bin
+
+# Environment files
+.env
+
+# Ignore Cynx local memory
+.cynx/
+
+# macOS junk
+.DS_Store
